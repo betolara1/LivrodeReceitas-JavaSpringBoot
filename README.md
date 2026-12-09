@@ -130,15 +130,6 @@ src/main/resources/static/index.html   # página web
 
 ---
 
-## 🗺️ Próximos passos
-
-- [ ] Trocar HTTP Basic por JWT (usando o meu [JWT Package](https://github.com/betolara1/JWT-Package))
-- [ ] Endpoints de categorias e favoritos (entidades já modeladas)
-- [ ] Testes com JUnit e MockMvc rodando no CI
-- [ ] Migrações com Flyway
-
----
-
 ## 👨‍💻 Autor
 
 **Roberto Kantovitz Lara**, desenvolvedor Java Full Stack
